@@ -6,7 +6,7 @@
 
 **تطبيق للعادات والتركيز · للآيفون والآيباد · قريبًا على App Store**
 
-🔗 **الموقع:** https://suraa-app.netlify.app
+🔗 **الموقع:** https://suraa-app.pages.dev
 
 🔗 **حساب سُرى على X:** https://x.com/suraa_app
 
@@ -20,9 +20,10 @@
 ## وش فيه؟
 - **العادات:** كل عادة تنجزها تنوّر كوكبك.
 - **التركيز:** كل جلسة رحلة بالصاروخ، والعدّاد يظهر على شاشة القفل.
-- **الكوكب:** تجمع ضوء من إنجازك وتزيّنه بلمسات سعودية: دلة، وفانوس، وبيت شعر، ونخلة.
+- **الكواكب:** سبعة كواكب، ولكل كوكب أرض خاصة ترتبها بالضوء اللي تجمعه: دلة، وفانوس، وبيت شعر، ونخلة.
+- **المواسم:** أغراض خاصة لرمضان والعيد ويوم التأسيس واليوم الوطني.
 - **الرفيق:** لمعة أو سهيل أو شبل، تأكّله وترقص معه.
-- **الأصدقاء:** صدارة أسبوعية، وزيارة كواكب بعض.
+- **الأصدقاء:** صدارة أسبوعية، وكوكب مشترك، وزيارات تترك فيها هدايا.
 - **لغتين:** عربي وإنجليزي.
 
 ## كيف انبنى؟
@@ -48,7 +49,7 @@
 
 **A habits and focus app for iPhone and iPad. Coming soon to the App Store.**
 
-Website: https://suraa-app.netlify.app/index-en · X: https://x.com/suraa_app
+Website: https://suraa-app.pages.dev/index-en · X: https://x.com/suraa_app
 
 Starting a habit is easy, keeping it is hard. **Suraa** turns habits and focus into a journey through space with **Lamaa**, a little star who keeps you company. The name comes from the Arabic word for travelling by night.
 
@@ -57,9 +58,10 @@ Starting a habit is easy, keeping it is hard. **Suraa** turns habits and focus i
 ### What it does
 - **Habits:** every habit you finish lights up your planet.
 - **Focus:** every session is a rocket trip, with the timer on the Lock Screen.
-- **Your planet:** collect light and decorate it with Saudi touches, such as a coffee pot, a lantern, a Bedouin tent and a palm.
+- **Planets:** seven planets, each with its own land to arrange using the light you collect: a coffee pot, a lantern, a Bedouin tent and a palm.
+- **Seasons:** special items for Ramadan, Eid, Founding Day and National Day.
 - **A companion:** Lamaa, Suhail or Shibl, to feed and dance with.
-- **Friends:** a weekly leaderboard, and visits to each other's planets.
+- **Friends:** a weekly leaderboard, a shared planet, and visits where you can leave gifts.
 - **Two languages:** Arabic and English.
 
 ### Built with
